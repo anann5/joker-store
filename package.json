@@ -48,9 +48,9 @@
     "web-push": "^3.6.7"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
-    "@babel/preset-env": "^7.29.7",
-    "@playwright/test": "^1.65.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@babel/preset-env": "^7.29.14",
+    "@playwright/test": "^1.65.1",
     "clean-css": "^5.3.3",
     "cross-env": "^7.0.3",
     "eslint": "^9.39.5",
@@ -59,6 +59,6 @@
     "nodemon": "^3.1.14",
     "sharp": "^0.35.5",
     "supertest": "^6.3.3",
-    "terser": "^5.51.2"
+    "terser": "^5.51.4"
   }
 }
